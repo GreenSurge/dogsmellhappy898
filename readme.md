@@ -10,4 +10,4 @@ https://academy.greensurge.me
 
 
 
-https://fastandcool.netlify.app/
+https://fastandcool.netlify.app/wasd.html
